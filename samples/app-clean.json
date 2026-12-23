@@ -1,0 +1,9 @@
+{
+  "note": "A written example of a Functions application inventory, not an export from a tenancy.",
+  "name": "orders-functions",
+  "subnet_ids": ["ocid1.subnet.oc1.ap-mumbai-1.example"],
+  "functions": [
+    {"name": "create-order", "image": "ap-mumbai-1.ocir.io/example/fn-create@sha256:1111111111111111111111111111111111111111111111111111111111111111", "memory_mbs": 256, "timeout_seconds": 60, "concurrency": 5, "provisioned_concurrency": 2, "config": {"LOG_LEVEL": "info"}},
+    {"name": "ship-order", "image": "ap-mumbai-1.ocir.io/example/fn-ship@sha256:2222222222222222222222222222222222222222222222222222222222222222", "memory_mbs": 128, "timeout_seconds": 30, "concurrency": 2, "provisioned_concurrency": 0, "config": {}}
+  ]
+}
