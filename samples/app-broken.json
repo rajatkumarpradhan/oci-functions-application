@@ -1,0 +1,9 @@
+{
+  "name": "checkout-functions",
+  "subnet_ids": [],
+  "functions": [
+    {"name": "checkout", "image": "ap-mumbai-1.ocir.io/example/fn-checkout:latest", "memory_mbs": 2048, "timeout_seconds": 900, "concurrency": 120, "provisioned_concurrency": 0, "config": {"DB_PASSWORD": "hunter2", "LOG_LEVEL": "debug"}},
+    {"name": "receipt", "image": "ap-mumbai-1.ocir.io/example/fn-receipt@sha256:3333333333333333333333333333333333333333333333333333333333333333", "memory_mbs": 128, "timeout_seconds": 120, "concurrency": 1, "provisioned_concurrency": 4, "config": {"STRIPE_TOKEN": "sk_test_000"}},
+    {"name": "report", "image": "ap-mumbai-1.ocir.io/example/fn-report@sha256:4444444444444444444444444444444444444444444444444444444444444444", "memory_mbs": 1024, "timeout_seconds": 120, "concurrency": 2, "provisioned_concurrency": 0, "config": {}}
+  ]
+}
